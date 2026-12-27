@@ -105,3 +105,48 @@
     color: #7f8c8d;
     font-size: 0.9rem;
 }
+```css
+/* ================= SPACING BETWEEN SECTION ITEMS ================= */
+
+/* Education */
+.edu-item + .edu-item {
+    margin-top: 1rem;
+}
+
+/* Professional Experience */
+.experience-card + .experience-card {
+    margin-top: 1rem;
+}
+
+/* Competitive Programming */
+.cp-card {
+    margin-bottom: 1rem;
+}
+
+/* Skill Categories */
+.skill-category + .skill-category {
+    margin-top: 1rem;
+}
+
+/* Projects */
+.project-card + .project-card {
+    margin-top: 1rem;
+}
+
+/* Research */
+.research-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.research-profile,
+.research-paper {
+    margin-bottom: 0.5rem;
+}
+
+/* Space between research paper title and link */
+.research-paper p {
+    margin-bottom: 1rem;
+}
