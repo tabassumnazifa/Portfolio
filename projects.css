@@ -98,3 +98,10 @@
 .project-card i {
   margin-right: 6px;
 }
+
+/* Replace .Locaton with .location */
+
+.location {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
