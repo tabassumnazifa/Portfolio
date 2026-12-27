@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Nazifa Tabassum - Software Developer, CSE Graduate, and Competitive Programmer. Explore my experience, technical skills, projects, and achievements.">
+    <meta name="description" content="Nazifa Tabassum - Software Developer, CSE Graduate, and Competitive Programmer. Explore my experience, technical skills, projects, research, and achievements.">
     <meta name="author" content="Nazifa Tabassum">
     <meta name="theme-color" content="#2c3e50">
 
@@ -14,6 +14,7 @@
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
@@ -41,15 +42,17 @@
                 <li><a href="#education">Education</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#problem-solving">Problem Solving</a></li>
+                <li><a href="#competitive-programming">Competitions</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
 
                 <li class="dropdown">
-                    <a href="#">More <i class="fa-solid fa-caret-down"></i></a>
+                    <a href="#certificates">
+                        More <i class="fa-solid fa-caret-down"></i>
+                    </a>
 
                     <ul class="dropdown-menu">
-                        <li><a href="#certificates">Certificates</a></li>
-                        <li><a href="#competitive-programming">Competitions</a></li>
+                        <li><a href="#certificates">Research & Publications</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </li>
@@ -72,8 +75,8 @@
                 Computer Science and Engineering graduate with professional
                 experience in software development and backend engineering.
                 Experienced in developing RESTful APIs, working with relational
-                databases, implementing caching solutions, and building
-                application features. Passionate about problem solving,
+                databases, implementing application features, and building
+                reliable backend services. Passionate about problem solving,
                 software engineering, and continuous learning.
             </p>
 
@@ -89,43 +92,47 @@
 
             <h2>Education</h2>
 
-            <div class="edu-item">
-                <div class="edu-left">
-                    <h3>BSc in Computer Science & Engineering</h3>
-                    <p>
-                        International University of Business Agriculture and
-                        Technology (IUBAT)
-                    </p>
+            <div class="education-grid">
+
+                <div class="edu-item">
+                    <div class="edu-left">
+                        <h3>BSc in Computer Science & Engineering</h3>
+                        <p>
+                            International University of Business Agriculture
+                            and Technology (IUBAT)
+                        </p>
+                    </div>
+
+                    <div class="edu-right">
+                        <p><strong>CGPA:</strong> 3.65</p>
+                        <p>2022 – 2026</p>
+                    </div>
                 </div>
 
-                <div class="edu-right">
-                    <p>CGPA: 3.65</p>
-                    <p>2022 – 2026</p>
-                </div>
-            </div>
+                <div class="edu-item">
+                    <div class="edu-left">
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <p>Government K.C. College, Jhenaidah</p>
+                    </div>
 
-            <div class="edu-item">
-                <div class="edu-left">
-                    <h3>Higher Secondary Certificate (HSC)</h3>
-                    <p>Government K.C. College, Jhenaidah</p>
-                </div>
-
-                <div class="edu-right">
-                    <p>GPA: 5.00</p>
-                    <p>2020</p>
-                </div>
-            </div>
-
-            <div class="edu-item">
-                <div class="edu-left">
-                    <h3>Secondary School Certificate (SSC)</h3>
-                    <p>Jhenaidah Government Girls' High School</p>
+                    <div class="edu-right">
+                        <p><strong>GPA:</strong> 5.00</p>
+                        <p>2020</p>
+                    </div>
                 </div>
 
-                <div class="edu-right">
-                    <p>GPA: 5.00</p>
-                    <p>2018</p>
+                <div class="edu-item">
+                    <div class="edu-left">
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <p>Jhenaidah Government Girls' High School</p>
+                    </div>
+
+                    <div class="edu-right">
+                        <p><strong>GPA:</strong> 5.00</p>
+                        <p>2018</p>
+                    </div>
                 </div>
+
             </div>
 
         </div>
@@ -138,62 +145,186 @@
 
             <h2>Professional Experience</h2>
 
-            <!-- ATI Limited -->
-            <div class="experience-card">
+            <div class="experience-container">
 
-                <h3>Trainee Developer (Java)</h3>
+                <!-- ATI LIMITED -->
+                <div class="experience-card">
 
-                <p class="company">ATI Limited</p>
+                    <div class="experience-header">
 
-                <p class="location">Dhaka, Bangladesh</p>
+                        <div>
+                            <h3>
+                                Trainee Software Developer
+                                <span>(Java)</span>
+                            </h3>
 
-                <p class="duration">November 2026 – Present</p>
+                            <p class="company">ATI Limited</p>
 
-                <p class="description">
-                    Working on the BMS – Navy Budget Management system,
-                    developing backend services and RESTful APIs using
-                    Python and FastAPI. Contributing to financial workflows,
-                    multi-level approval processes, and reporting features.
-                    Working with PostgreSQL for database design and query
-                    optimization, and Redis for caching and single-device
-                    login functionality. Also involved in backend
-                    architecture improvements, automation, bug fixing,
-                    and collaboration with frontend and QA teams.
-                </p>
+                            <p class="location">
+                                <i class="fas fa-location-dot"></i>
+                                Uttara, Dhaka, Bangladesh
+                            </p>
+                        </div>
 
-                <div class="tech-stack">
-                    <span>Java</span>
-                    <span>FastAPI</span>
-                    <span>PostgreSQL</span>
-                    <span>SpringBoot</span>
-                    <span>Hexagonal Architechture</span>
+                        <span class="duration">
+                            Aug 2026 – Present
+                        </span>
+
+                    </div>
+
+                    <p class="description">
+                        Contributing to enterprise Java application development,
+                        RESTful API implementation, database operations,
+                        SQL queries, debugging, and application maintenance.
+                    </p>
+
+                    <!-- ATI PROJECT -->
+                    <div class="project-section">
+
+                        <div class="project-heading">
+
+                            <div>
+                                <span class="project-label">PROJECT</span>
+                                <h4>Accounts Management System</h4>
+                            </div>
+
+                            <div class="client-info">
+                                <span class="client-label">CLIENT</span>
+                                <strong>DRUG International Limited</strong>
+                            </div>
+
+                        </div>
+
+                        <ul class="experience-details">
+
+                            <li>
+                                Developed enterprise accounting features using
+                                Java Spring Boot and Angular, including Account
+                                Groups, Chart of Accounts, and Role-Based Access
+                                Control (RBAC).
+                            </li>
+
+                            <li>
+                                Worked with PostgreSQL schemas and Flyway
+                                version-controlled migrations to maintain database
+                                consistency and support reliable deployments.
+                            </li>
+
+                            <li>
+                                Implemented audit logging to track before-and-after
+                                data changes and capture user IP addresses for
+                                accountability and security.
+                            </li>
+
+                        </ul>
+
+                        <div class="tech-stack">
+                            <span>Java 21</span>
+                            <span>Spring Boot 3</span>
+                            <span>Spring Security</span>
+                            <span>JWT</span>
+                            <span>Spring Data JPA</span>
+                            <span>PostgreSQL</span>
+                            <span>Flyway</span>
+                            <span>Angular</span>
+                            <span>TypeScript</span>
+                            <span>RESTful APIs</span>
+                        </div>
+
+                    </div>
+
                 </div>
 
-            </div>
 
-            <!-- Drive Safe -->
-            <div class="experience-card">
+                <!-- DRIVE SAFE -->
+                <div class="experience-card">
 
-                <h3>Software Engineer Intern</h3>
+                    <div class="experience-header">
 
-                <p class="company">Drive Safe</p>
+                        <div>
+                            <h3>
+                                Intern Software Developer
+                                <span>(.NET)</span>
+                            </h3>
 
-                <p class="location">Remote</p>
+                            <p class="company">Drive Safe</p>
 
-                <p class="duration">June 2026 – August 2026</p>
+                            <p class="location">
+                                <i class="fas fa-globe"></i>
+                                Remote
+                            </p>
+                        </div>
 
-                <p class="description">
-                    Worked on mobile application development using C#
-                    and .NET. Gained hands-on experience in user
-                    interface development, state management, API
-                    integration, and cross-platform application development.
-                </p>
+                        <span class="duration">
+                            May 2026 – Jul 2026
+                        </span>
 
-                <div class="tech-stack">
-                    <span>C#</span>
-                    <span>.NET</span>
-                    <span>Website Development</span>
-                    <span>API Integration</span>
+                    </div>
+
+                    <p class="description">
+                        Contributed to .NET application development,
+                        backend functionality, database integration,
+                        and full-stack application features.
+                    </p>
+
+                    <!-- DRIVE SAFE PROJECT -->
+                    <div class="project-section">
+
+                        <div class="project-heading">
+
+                            <div>
+                                <span class="project-label">PROJECT</span>
+                                <h4>Food Delivery Management System</h4>
+                            </div>
+
+                            <div class="client-info">
+                                <span class="client-label">PROJECT TYPE</span>
+                                <strong>Full-Stack Web Application</strong>
+                            </div>
+
+                        </div>
+
+                        <ul class="experience-details">
+
+                            <li>
+                                Developed a multi-role food delivery platform
+                                supporting Customers, Restaurant Owners, Delivery
+                                Riders, and Super Administrators, with restaurant
+                                browsing, menu management, cart, checkout, and
+                                order processing.
+                            </li>
+
+                            <li>
+                                Built RESTful APIs using ASP.NET Core Web API
+                                and Entity Framework Core, implementing
+                                authentication and role-based authorization
+                                with ASP.NET Core Identity and JWT.
+                            </li>
+
+                            <li>
+                                Implemented administrative and rider management
+                                workflows and integrated SSLCommerz Sandbox
+                                for payment initiation and transaction validation.
+                            </li>
+
+                        </ul>
+
+                        <div class="tech-stack">
+                            <span>C#</span>
+                            <span>ASP.NET Core Web API</span>
+                            <span>Entity Framework Core</span>
+                            <span>SQL Server</span>
+                            <span>React.js</span>
+                            <span>JavaScript</span>
+                            <span>JWT</span>
+                            <span>ASP.NET Core Identity</span>
+                            <span>Axios</span>
+                            <span>SignalR</span>
+                            <span>SSLCommerz</span>
+                        </div>
+
+                    </div>
+
                 </div>
 
             </div>
@@ -215,6 +346,7 @@
                     <p>Handle: L_U_N_A</p>
 
                     <a href="https://codeforces.com/profile/L_U_N_A"
+                       target="_blank" rel="noopener noreferrer"
                        class="btn-small">
                         View Profile
                     </a>
@@ -225,6 +357,7 @@
                     <p>Handle: nazifatabassum</p>
 
                     <a href="https://www.codechef.com/users/nazifatabassum"
+                       target="_blank" rel="noopener noreferrer"
                        class="btn-small">
                         View Profile
                     </a>
@@ -235,6 +368,7 @@
                     <p>Handle: n_azifa</p>
 
                     <a href="https://toph.co/u/n_azifa"
+                       target="_blank" rel="noopener noreferrer"
                        class="btn-small">
                         View Profile
                     </a>
@@ -245,6 +379,7 @@
                     <p>Handle: n_azifa</p>
 
                     <a href="https://leetcode.com/u/n_azifa/"
+                       target="_blank" rel="noopener noreferrer"
                        class="btn-small">
                         View Profile
                     </a>
@@ -272,13 +407,13 @@
                         <p>Team: IUBAT_Wrong_Answer</p>
 
                         <a href="https://icpc.global/regionals/finder/Dhaka-2025/standings"
+                           target="_blank" rel="noopener noreferrer"
                            class="btn-small">
                             View Standings
                         </a>
 
                     </div>
                 </div>
-
 
                 <div class="cp-card">
                     <div class="cp-content">
@@ -291,13 +426,13 @@
                         <p>Team: IUBAT_Trio</p>
 
                         <a href="https://toph.co/c/uap-inter-university-collaborative-1-0-junior/standings"
+                           target="_blank" rel="noopener noreferrer"
                            class="btn-small">
                             View Standings
                         </a>
 
                     </div>
                 </div>
-
 
                 <div class="cp-card">
                     <div class="cp-content">
@@ -310,13 +445,13 @@
                         <p>Team: IUBAT_INT_MAX</p>
 
                         <a href="https://toph.co/c/bubt-inter-university-collaborative/standings"
+                           target="_blank" rel="noopener noreferrer"
                            class="btn-small">
                             View Standings
                         </a>
 
                     </div>
                 </div>
-
 
                 <div class="cp-card">
                     <div class="cp-content">
@@ -326,6 +461,7 @@
                         <p>Individual Programming Contest – IUBAT</p>
 
                         <a href="https://toph.co/contests/training/eq2nk3p/standings"
+                           target="_blank" rel="noopener noreferrer"
                            class="btn-small">
                             View Standings
                         </a>
@@ -333,7 +469,7 @@
                     </div>
                 </div>
 
-                 <div class="cp-card">
+                <div class="cp-card">
                     <div class="cp-content">
 
                         <h4>IUBAT Female Programming Contest March 2024</h4>
@@ -341,6 +477,7 @@
                         <p>Individual Programming Contest – IUBAT</p>
 
                         <a href="https://toph.co/contests/training/u9yrqxl/standings"
+                           target="_blank" rel="noopener noreferrer"
                            class="btn-small">
                             View Standings
                         </a>
@@ -360,65 +497,71 @@
 
             <h2>Technical Skills</h2>
 
-            <!-- Programming Languages -->
-            <div class="skill-category">
+            <div class="skills-grid">
 
-                <h3>Programming Languages</h3>
+                <!-- Programming Languages -->
+                <div class="skill-category">
 
-                <div class="skill-list">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">C</span>
-                    <span class="skill-tag">C++</span>
-                    <span class="skill-tag">C#</span>
-                    <span class="skill-tag">Java</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">Dart</span>
+                    <h3>Programming Languages</h3>
+
+                    <div class="skill-list">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Dart</span>
+                    </div>
+
                 </div>
 
-            </div>
+                <!-- Frameworks -->
+                <div class="skill-category">
 
+                    <h3>Frameworks & Technologies</h3>
 
-            <!-- Frameworks -->
-            <div class="skill-category">
+                    <div class="skill-list">
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">ASP.NET MVC</span>
+                        <span class="skill-tag">ASP.NET Core</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Angular</span>
+                        <span class="skill-tag">React.js</span>
+                    </div>
 
-                <h3>Frameworks & Technologies</h3>
-
-                <div class="skill-list">
-                    <span class="skill-tag">FastAPI</span>
-                    <span class="skill-tag">ASP.NET MVC</span>
-                    <span class="skill-tag">Flutter</span>
-                    <span class="skill-tag">Spring Boot</span>
                 </div>
 
-            </div>
+                <!-- Databases -->
+                <div class="skill-category">
 
+                    <h3>Databases & Caching</h3>
 
-            <!-- Databases -->
-            <div class="skill-category">
+                    <div class="skill-list">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
 
-                <h3>Databases & Caching</h3>
-
-                <div class="skill-list">
-                    <span class="skill-tag">PostgreSQL</span>
-                    <span class="skill-tag">Redis</span>
-                    <span class="skill-tag">SQL</span>
                 </div>
 
-            </div>
+                <!-- Core Areas -->
+                <div class="skill-category">
 
+                    <h3>Core Areas</h3>
 
-            <!-- Core Areas -->
-            <div class="skill-category">
+                    <div class="skill-list">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Object-Oriented Programming</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">RESTful API Development</span>
+                        <span class="skill-tag">Backend Development</span>
+                        <span class="skill-tag">Database Management</span>
+                    </div>
 
-                <h3>Core Areas</h3>
-
-                <div class="skill-list">
-                    <span class="skill-tag">Data Structures</span>
-                    <span class="skill-tag">Algorithms</span>
-                    <span class="skill-tag">Object-Oriented Programming</span>
-                    <span class="skill-tag">Problem Solving</span>
-                    <span class="skill-tag">RESTful API Development</span>
-                    <span class="skill-tag">Backend Development</span>
                 </div>
 
             </div>
@@ -433,139 +576,148 @@
 
             <h2>Projects</h2>
 
-            <div class="project-card">
+            <div class="projects-container">
 
-                <h3>LifeNet-Assist</h3>
+                <div class="project-card">
 
-                <p>
-                    An ASP.NET MVC-based smart volunteer and emergency
-                    response system designed to connect volunteers
-                    with people requiring emergency assistance.
-                </p>
+                    <h3>LifeNet-Assist</h3>
 
-                <a href="https://github.com/tabassumnazifa/LifeNet-Assist"
-                   target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
+                    <p>
+                        An ASP.NET MVC-based smart volunteer and emergency
+                        response system designed to connect volunteers
+                        with people requiring emergency assistance.
+                    </p>
 
-            </div>
+                    <a href="https://github.com/tabassumnazifa/LifeNet-Assist"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
 
+                </div>
 
-            <div class="project-card">
+                <div class="project-card">
 
-                <h3>Online Flower and Gift Shop</h3>
+                    <h3>Online Flower and Gift Shop</h3>
 
-                <p>
-                    An ASP.NET MVC-based e-commerce application
-                    for browsing and purchasing flowers and gifts.
-                </p>
+                    <p>
+                        An ASP.NET MVC-based e-commerce application
+                        for browsing and purchasing flowers and gifts.
+                    </p>
 
-                <a href="https://github.com/tabassumnazifa/FlowerGiftShop"
-                   target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
+                    <a href="https://github.com/tabassumnazifa/FlowerGiftShop"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
 
-            </div>
+                </div>
 
+                <div class="project-card">
 
-            <div class="project-card">
+                    <h3>Real-Time Chat Box</h3>
 
-                <h3>Real-Time Chat Box</h3>
+                    <p>
+                        A real-time web-based chat application built using
+                        ASP.NET Core MVC, SignalR, and ASP.NET Identity.
+                    </p>
 
-                <p>
-                    A real-time web-based chat application built using
-                    ASP.NET Core MVC, SignalR, and ASP.NET Identity.
-                </p>
+                    <a href="https://github.com/tabassumnazifa/Real-Time-Chat-Box"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
 
-                <a href="https://github.com/tabassumnazifa/Real-Time-Chat-Box"
-                   target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
+                </div>
 
-            </div>
+                <div class="project-card">
 
+                    <h3>Real-Time Mail Verification</h3>
 
-            <div class="project-card">
+                    <p>
+                        A web application implementing email verification
+                        through Gmail SMTP to support user registration
+                        and account verification.
+                    </p>
 
-                <h3>Real-Time Mail Verification</h3>
+                    <a href="https://github.com/tabassumnazifa/Real-Time-Mail-Varification"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
 
-                <p>
-                    A web application implementing email verification
-                    through Gmail SMTP to support user registration
-                    and account verification.
-                </p>
-
-                <a href="https://github.com/tabassumnazifa/Real-Time-Mail-Varification"
-                   target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
+                </div>
 
             </div>
 
         </div>
     </section>
 
-<!-- ================= RESEARCH WORK ================= -->
-<section id="certificates">
-    <div class="container">
 
-        <h2>Research & Publications</h2>
+    <!-- ================= RESEARCH & PUBLICATIONS ================= -->
+    <section id="certificates">
+        <div class="container">
 
-        <div class="research-grid">
+            <h2>Research & Publications</h2>
 
-            <!-- Google Scholar -->
-            <div class="research-card">
-                <div class="research-icon">
-                    <i class="fas fa-graduation-cap"></i>
+            <div class="research-grid">
+
+                <!-- Google Scholar -->
+                <div class="research-card">
+
+                    <div class="research-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="research-content">
+
+                        <h3>Google Scholar</h3>
+
+                        <p>
+                            Explore my academic profile, research interests,
+                            citations, and publications.
+                        </p>
+
+                        <a href="https://scholar.google.com/citations?hl=en&user=rrFllnoAAAAJ"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn-small">
+                            View Profile
+                        </a>
+
+                    </div>
                 </div>
 
-                <div class="research-content">
-                    <h3>Google Scholar</h3>
+                <!-- Research Paper -->
+                <div class="research-card">
 
-                    <p>
-                        Explore my academic profile, research interests,
-                        citations, and publications.
-                    </p>
+                    <div class="research-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
 
-                    <a href="https://scholar.google.com/citations?hl=en&user=rrFllnoAAAAJ"
-                       target="_blank" rel="noopener noreferrer"
-                       class="btn-small">
-                        View Profile
-                    </a>
+                    <div class="research-content">
+
+                        <h3>Research Publication</h3>
+
+                        <p class="paper-title">
+                            Multi-Architecture Comparative Framework for
+                            Bangla Sign Language Classification Using CNN
+                            and Transformer Models.
+                        </p>
+
+                        <span class="research-type">
+                            IEEE Xplore Publication
+                        </span>
+
+                        <a href="https://ieeexplore.ieee.org/abstract/document/11546199"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn-small">
+                            View Paper
+                        </a>
+
+                    </div>
                 </div>
-            </div>
 
-            <!-- Research Paper -->
-            <div class="research-card">
-                <div class="research-icon">
-                    <i class="fas fa-file-alt"></i>
-                </div>
-
-                <div class="research-content">
-                    <h3>Research Publication</h3>
-
-                    <p class="paper-title">
-                        Multi-Architecture Comparative Framework for
-                        Bangla Sign Language Classification Using CNN
-                        and Transformer Models.
-                    </p>
-
-                    <span class="research-type">
-                        IEEE Xplore Publication<br>
-                    </span>
-
-                    <a href="https://ieeexplore.ieee.org/abstract/document/11546199"
-                       target="_blank" rel="noopener noreferrer"
-                       class="btn-small">
-                        View Paper
-                    </a>
-                </div>
             </div>
 
         </div>
+    </section>
 
-    </div>
-</section>
 
     <!-- ================= CONTACT ================= -->
     <section id="contact">
@@ -576,6 +728,7 @@
             <div class="contact-grid">
 
                 <div class="contact-item">
+
                     <h3>
                         <i class="fas fa-envelope"></i> Email
                     </h3>
@@ -583,10 +736,11 @@
                     <a href="mailto:tnazifa003@gmail.com">
                         tnazifa003@gmail.com
                     </a>
+
                 </div>
 
-
                 <div class="contact-item">
+
                     <h3>
                         <i class="fab fa-github"></i> GitHub
                     </h3>
@@ -595,10 +749,11 @@
                        target="_blank" rel="noopener noreferrer">
                         github.com/tabassumnazifa
                     </a>
+
                 </div>
 
-
                 <div class="contact-item">
+
                     <h3>
                         <i class="fab fa-linkedin"></i> LinkedIn
                     </h3>
@@ -607,6 +762,7 @@
                        target="_blank" rel="noopener noreferrer">
                         linkedin.com/in/nazifa-tabassum
                     </a>
+
                 </div>
 
             </div>
@@ -617,8 +773,8 @@
 
     <!-- ================= FOOTER ================= -->
     <footer>
-        <div class="container"
-             style="text-align:center; padding:2rem 0; color:#888;">
+
+        <div class="container">
 
             <p>Built with dedication and clean code.</p>
 
@@ -627,6 +783,7 @@
             </p>
 
         </div>
+
     </footer>
 
 </body>
